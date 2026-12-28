@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-70 -70 3200 1813" role="img"><title>PixelLab: a slider moves across Van Gogh's The Starry Night, before and after histogram equalization</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-70 -70 3200 1813" width="1280" height="725" role="img"><title>PixelLab: a slider moves across Van Gogh's The Starry Night, before and after histogram equalization</title>
 <defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1c9"/><stop offset=".45" stop-color="#e3b661"/><stop offset="1" stop-color="#9a6a24"/></linearGradient><radialGradient id="g"><stop offset="0" stop-color="#0070f3" stop-opacity=".6"/><stop offset="1" stop-color="#0070f3" stop-opacity="0"/></radialGradient>
 <clipPath id="win"><rect width="3060" height="1673" rx="34"/></clipPath>
 <clipPath id="pic"><rect x="215" y="279" width="1778" height="1252"/></clipPath>
