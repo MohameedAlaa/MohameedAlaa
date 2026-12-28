@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Mohamed Alaa Refaee — Computer Engineering Student, AI, Computer Vision and Full-Stack Systems">
+  <defs>
+    <radialGradient id="obsGlowGold" cx="76%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#e4b363" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#d96b43" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#06070b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="synapseGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e4b363" stop-opacity="0.18" />
+      <stop offset="50%" stop-color="#e4b363" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#d96b43" stop-opacity="0.22" />
+    </linearGradient>
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e4b363" stop-opacity="0" />
+      <stop offset="50%" stop-color="#f2c97d" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#e4b363" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="bannerClip">
+      <rect width="1280" height="360" rx="8" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .orbit-outer { transform-origin: 960px 180px; animation: orbitSpin 42s linear infinite; }
+    .orbit-inner { transform-origin: 960px 180px; animation: orbitSpinRev 28s linear infinite; }
+    .node-pulse-a { animation: nodeGlow 3.6s ease-in-out infinite; }
+    .node-pulse-b { animation: nodeGlow 4.4s ease-in-out 1.2s infinite; }
+    .node-pulse-c { animation: nodeGlow 5.1s ease-in-out 2.1s infinite; }
+    .filament { stroke-dasharray: 6 6; animation: dashDrift 18s linear infinite; }
+    .telemetry-sweep { animation: sweepX 6.5s ease-in-out infinite; }
+    @keyframes orbitSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes orbitSpinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes nodeGlow { 0%, 100% { opacity: 0.42; } 50% { opacity: 1; } }
+    @keyframes dashDrift { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -120; } }
+    @keyframes sweepX { 0% { transform: translateX(-220px); opacity: 0; } 20% { opacity: 0.85; } 80% { opacity: 0.85; } 100% { transform: translateX(460px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .orbit-outer, .orbit-inner, .node-pulse-a, .node-pulse-b, .node-pulse-c, .filament, .telemetry-sweep { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#bannerClip)">
+    <rect width="1280" height="360" fill="#06070b" />
+    <rect width="1280" height="360" fill="url(#obsGlowGold)" />
+    <rect x="20" y="20" width="1240" height="320" fill="none" stroke="#f4f1ea" stroke-opacity="0.08" stroke-width="1" />
+    <rect x="20" y="20" width="320" height="2" fill="#e4b363" />
+
+    <g aria-hidden="true">
+      <g class="orbit-outer">
+        <ellipse cx="960" cy="180" rx="225" ry="118" fill="none" stroke="#e4b363" stroke-opacity="0.22" stroke-width="1" transform="rotate(-14 960 180)" />
+        <circle cx="1178" cy="126" r="4" fill="#e4b363" />
+        <circle cx="742" cy="234" r="3" fill="#d96b43" />
+      </g>
+      <g class="orbit-inner">
+        <ellipse cx="960" cy="180" rx="142" ry="74" fill="none" stroke="#d96b43" stroke-opacity="0.28" stroke-width="1" transform="rotate(20 960 180)" />
+        <circle cx="1093" cy="228" r="3.2" fill="#f4f1ea" />
+      </g>
+
+      <g stroke="url(#synapseGold)" stroke-width="1.2" fill="none">
+        <line x1="790" y1="120" x2="885" y2="88" class="filament" />
+        <line x1="885" y1="88" x2="965" y2="150" class="filament" />
+        <line x1="965" y1="150" x2="1075" y2="102" class="filament" />
+        <line x1="1075" y1="102" x2="1160" y2="178" class="filament" />
+        <line x1="790" y1="120" x2="848" y2="215" class="filament" />
+        <line x1="848" y1="215" x2="965" y2="150" class="filament" />
+        <line x1="848" y1="215" x2="952" y2="262" class="filament" />
+        <line x1="965" y1="150" x2="1055" y2="238" class="filament" />
+        <line x1="952" y1="262" x2="1055" y2="238" class="filament" />
+        <line x1="1055" y1="238" x2="1160" y2="178" class="filament" />
+        <line x1="885" y1="88" x2="1075" y2="102" stroke-opacity="0.35" />
+      </g>
+
+      <circle cx="790" cy="120" r="4.5" fill="#e4b363" class="node-pulse-a" />
+      <circle cx="885" cy="88" r="5" fill="#f4f1ea" class="node-pulse-b" />
+      <circle cx="965" cy="150" r="6.5" fill="#e4b363" class="node-pulse-a" />
+      <circle cx="965" cy="150" r="14" fill="none" stroke="#e4b363" stroke-opacity="0.32" stroke-width="1" class="node-pulse-a" />
+      <circle cx="1075" cy="102" r="4.5" fill="#d96b43" class="node-pulse-c" />
+      <circle cx="1160" cy="178" r="5.5" fill="#e4b363" class="node-pulse-b" />
+      <circle cx="848" cy="215" r="4.5" fill="#f4f1ea" class="node-pulse-c" />
+      <circle cx="952" cy="262" r="5" fill="#d96b43" class="node-pulse-a" />
+      <circle cx="1055" cy="238" r="5" fill="#e4b363" class="node-pulse-b" />
+
+      <circle cx="720" cy="72" r="1.4" fill="#f4f1ea" opacity="0.55" />
+      <circle cx="1195" cy="68" r="1.6" fill="#e4b363" opacity="0.65" />
+      <circle cx="1212" cy="268" r="1.4" fill="#f4f1ea" opacity="0.5" />
+      <circle cx="758" cy="296" r="1.5" fill="#e4b363" opacity="0.5" />
+      <circle cx="1022" cy="54" r="1.3" fill="#f4f1ea" opacity="0.45" />
+      <circle cx="1125" cy="300" r="1.5" fill="#d96b43" opacity="0.55" />
+    </g>
+
+    <g transform="translate(68, 62)">
+      <rect x="0" y="0" width="40" height="40" rx="2" fill="#0d1018" stroke="#e4b363" stroke-opacity="0.45" stroke-width="1.2" />
+      <path d="M7.5 28.5 V11.5 L15 21.8 L22.5 11.5 V28.5" fill="none" stroke="#e4b363" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M26 28.5 V11.5 H30.8 C33.4 11.5 34.8 13.1 34.8 15.6 C34.8 18 33.4 19.6 30.8 19.6 H26 M30.2 19.6 L34.8 28.5" fill="none" stroke="#f4f1ea" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+      <circle cx="58" cy="20" r="4" fill="#d96b43" class="node-pulse-a" />
+      <text x="72" y="25" fill="#b0aba0" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" letter-spacing="1.6">
+        NOCTURNAL OBSERVATORY · GITHUB PROFILE
+      </text>
+
+      <text x="0" y="106" fill="#f4f1ea" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="54" font-weight="800" letter-spacing="-1.6">
+        Mohamed Alaa
+      </text>
+      <text x="0" y="160" fill="#e4b363" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="54" font-weight="800" letter-spacing="-1.6">
+        Refaee
+      </text>
+
+      <text x="0" y="198" fill="#d4d0c7" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="500">
+        Computer Engineering Student · AI &amp; Computer Vision · Full-Stack Systems
+      </text>
+
+      <rect x="0" y="220" width="585" height="1" fill="#f4f1ea" fill-opacity="0.12" />
+      <rect x="0" y="219.5" width="140" height="2" fill="url(#pulseBeam)" class="telemetry-sweep" />
+
+      <text x="0" y="248" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5">
+        <tspan fill="#e4b363" font-weight="600">DEPI ML INTERN</tspan>
+        <tspan fill="#8a867d" dx="12">·</tspan>
+        <tspan fill="#f4f1ea" dx="12">PYTORCH / OPENCV / FASTAPI</tspan>
+        <tspan fill="#8a867d" dx="12">·</tspan>
+        <tspan fill="#e4b363" dx="12">mohamedrefaee.vercel.app</tspan>
+      </text>
+    </g>
+  </g>
+</svg>

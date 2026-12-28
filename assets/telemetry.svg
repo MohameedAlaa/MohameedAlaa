@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Commit telemetry across 5 featured public repositories: DataLens 42, PixelLab 34, CaloriX 33, FaceSense 26, Handwriting 13.">
+  <defs>
+    <radialGradient id="telGlow" cx="84%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#e4b363" stop-opacity="0.14" />
+      <stop offset="55%" stop-color="#d96b43" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#06070b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="barGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d96b43" />
+      <stop offset="55%" stop-color="#e4b363" />
+      <stop offset="100%" stop-color="#f2c97d" />
+    </linearGradient>
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e4b363" stop-opacity="0" />
+      <stop offset="50%" stop-color="#f2c97d" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#e4b363" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="telClip">
+      <rect width="1280" height="340" rx="8" />
+    </clipPath>
+  </defs>
+  <style>
+    .node-pulse-a { animation: nodeGlow 3.6s ease-in-out infinite; }
+    .node-pulse-b { animation: nodeGlow 4.4s ease-in-out 1.1s infinite; }
+    .node-pulse-c { animation: nodeGlow 5.0s ease-in-out 2.0s infinite; }
+    .telemetry-sweep { animation: sweepX 7.2s ease-in-out infinite; }
+    @keyframes nodeGlow { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    @keyframes sweepX { 0% { transform: translateX(-200px); opacity: 0; } 20% { opacity: 0.85; } 80% { opacity: 0.85; } 100% { transform: translateX(1080px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .node-pulse-a, .node-pulse-b, .node-pulse-c, .telemetry-sweep { animation: none; } }
+  </style>
+  <g clip-path="url(#telClip)">
+    <rect width="1280" height="340" fill="#06070b" />
+    <rect width="1280" height="340" fill="url(#telGlow)" />
+    <rect x="20" y="20" width="1240" height="300" fill="none" stroke="#f4f1ea" stroke-opacity="0.08" stroke-width="1" />
+    <rect x="20" y="20" width="260" height="2" fill="#e4b363" />
+
+    <g stroke="#f4f1ea" stroke-opacity="0.05" stroke-width="1">
+      <line x1="460" y1="84" x2="460" y2="294" />
+      <line x1="620" y1="84" x2="620" y2="294" />
+      <line x1="780" y1="84" x2="780" y2="294" />
+      <line x1="940" y1="84" x2="940" y2="294" />
+      <line x1="1100" y1="84" x2="1100" y2="294" />
+    </g>
+
+    <circle cx="62" cy="54" r="4" fill="#d96b43" class="node-pulse-a" />
+    <text x="76" y="59" fill="#b0aba0" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" letter-spacing="1.6">
+      COMMIT TELEMETRY · FEATURED PUBLIC REPOSITORIES
+    </text>
+    <text x="1220" y="59" text-anchor="end" fill="#8a867d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">
+      <tspan fill="#e4b363" font-weight="600">148 COMMITS</tspan> · 5 CORE SYSTEMS
+    </text>
+
+    <rect x="58" y="74" width="1164" height="1" fill="#f4f1ea" fill-opacity="0.1" />
+    <rect x="58" y="73.5" width="160" height="2" fill="url(#pulseBeam)" class="telemetry-sweep" />
+    
+    <g transform="translate(0, 104)">
+      <text x="58" y="5" fill="#8a867d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">01</text>
+      <text x="92" y="5" fill="#f4f1ea" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700">DataLens-Analytics</text>
+      <text x="92" y="21" fill="#8a867d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">FastAPI · pandas · ChromaDB · Gemini</text>
+      <rect x="460" y="-3" width="640" height="8" rx="4" fill="#131824" />
+      <rect x="460" y="-3" width="640" height="8" rx="4" fill="url(#barGold)" />
+      <circle cx="1100" cy="1" r="4.5" fill="#f2c97d" class="node-pulse-a" />
+      <circle cx="1100" cy="1" r="9" fill="none" stroke="#e4b363" stroke-opacity="0.32" stroke-width="1" class="node-pulse-a" />
+      <text x="1220" y="6" text-anchor="end" fill="#e4b363" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" font-weight="700">42</text>
+      <text x="1186" y="6" text-anchor="end" fill="#8a867d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">COMMITS</text>
+    </g>
+    <g transform="translate(0, 146)">
+      <text x="58" y="5" fill="#8a867d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">02</text>
+      <text x="92" y="5" fill="#f4f1ea" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700">PixelLab</text>
+      <text x="92" y="21" fill="#8a867d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">PySide6 · OpenCV · ONNX Runtime</text>
+      <rect x="460" y="-3" width="640" height="8" rx="4" fill="#131824" />
+      <rect x="460" y="-3" width="518" height="8" rx="4" fill="url(#barGold)" />
+      <circle cx="978" cy="1" r="4.5" fill="#f2c97d" class="node-pulse-b" />
+      <circle cx="978" cy="1" r="9" fill="none" stroke="#e4b363" stroke-opacity="0.32" stroke-width="1" class="node-pulse-b" />
+      <text x="1220" y="6" text-anchor="end" fill="#e4b363" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" font-weight="700">34</text>
+      <text x="1186" y="6" text-anchor="end" fill="#8a867d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">COMMITS</text>
+    </g>
+    <g transform="translate(0, 188)">
+      <text x="58" y="5" fill="#8a867d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">03</text>
+      <text x="92" y="5" fill="#f4f1ea" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700">CaloriX</text>
+      <text x="92" y="21" fill="#8a867d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">FastAPI · scikit-learn · Gemini</text>
+      <rect x="460" y="-3" width="640" height="8" rx="4" fill="#131824" />
+      <rect x="460" y="-3" width="503" height="8" rx="4" fill="url(#barGold)" />
+      <circle cx="963" cy="1" r="4.5" fill="#f2c97d" class="node-pulse-c" />
+      <circle cx="963" cy="1" r="9" fill="none" stroke="#e4b363" stroke-opacity="0.32" stroke-width="1" class="node-pulse-c" />
+      <text x="1220" y="6" text-anchor="end" fill="#e4b363" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" font-weight="700">33</text>
+      <text x="1186" y="6" text-anchor="end" fill="#8a867d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">COMMITS</text>
+    </g>
+    <g transform="translate(0, 230)">
+      <text x="58" y="5" fill="#8a867d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">04</text>
+      <text x="92" y="5" fill="#f4f1ea" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700">FaceSense-AI</text>
+      <text x="92" y="21" fill="#8a867d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">PyTorch · OpenCV · FastAPI</text>
+      <rect x="460" y="-3" width="640" height="8" rx="4" fill="#131824" />
+      <rect x="460" y="-3" width="396" height="8" rx="4" fill="url(#barGold)" />
+      <circle cx="856" cy="1" r="4.5" fill="#f2c97d" class="node-pulse-a" />
+      <circle cx="856" cy="1" r="9" fill="none" stroke="#e4b363" stroke-opacity="0.32" stroke-width="1" class="node-pulse-a" />
+      <text x="1220" y="6" text-anchor="end" fill="#e4b363" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" font-weight="700">26</text>
+      <text x="1186" y="6" text-anchor="end" fill="#8a867d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">COMMITS</text>
+    </g>
+    <g transform="translate(0, 272)">
+      <text x="58" y="5" fill="#8a867d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">05</text>
+      <text x="92" y="5" fill="#f4f1ea" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700">Handwriting Recognition</text>
+      <text x="92" y="21" fill="#8a867d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">TensorFlow · Keras · Streamlit</text>
+      <rect x="460" y="-3" width="640" height="8" rx="4" fill="#131824" />
+      <rect x="460" y="-3" width="198" height="8" rx="4" fill="url(#barGold)" />
+      <circle cx="658" cy="1" r="4.5" fill="#f2c97d" class="node-pulse-b" />
+      <circle cx="658" cy="1" r="9" fill="none" stroke="#e4b363" stroke-opacity="0.32" stroke-width="1" class="node-pulse-b" />
+      <text x="1220" y="6" text-anchor="end" fill="#e4b363" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" font-weight="700">13</text>
+      <text x="1186" y="6" text-anchor="end" fill="#8a867d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">COMMITS</text>
+    </g>
+  </g>
+</svg>

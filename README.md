@@ -1,9 +1,13 @@
-![Mohamed Alaa, Computer Engineering student, building with AI and computer vision. Behind the name: Van Gogh's Starry Night Over the Rhône.](assets/banner.jpg)
+<p align="center">
+  <img src="assets/banner.svg" alt="Mohamed Alaa Refaee — Computer Engineering Student, AI, Computer Vision and Full-Stack Systems" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://mohamedrefaee.vercel.app/"><img src="assets/badges/portfolio.svg" alt="Live Portfolio — mohamedrefaee.vercel.app" /></a>
+  <a href="https://linkedin.com/in/mohameedalaa"><img src="assets/badges/linkedin.svg" alt="LinkedIn — in/mohameedalaa" /></a>
+</p>
 
 I study Computer Engineering at the Modern Academy of Engineering & Technology and trained as a machine learning intern with the Digital Egypt Pioneers Initiative (DEPI). I like taking a model past the notebook and turning it into an app that people can open and use.
-
-<a href="https://mohamedrefaee.vercel.app/"><img src="assets/badges/portfolio.svg" alt="Portfolio"></a>
-<a href="https://linkedin.com/in/mohameedalaa"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
 
 ## Latest: PixelLab
 
@@ -38,7 +42,9 @@ I study Computer Engineering at the Modern Academy of Engineering & Technology a
 
 <sub>The handwriting app may need a minute to wake up.</sub>
 
-![A river at night. Each lamp on the shore is one of my projects, and the longer its reflection in the water, the more commits it has.](assets/lights.svg)
+<p align="center">
+  <img src="assets/telemetry.svg" alt="Commit telemetry across 5 featured public repositories: DataLens 42, PixelLab 34, CaloriX 33, FaceSense 26, Handwriting 13." width="100%" />
+</p>
 
 ## What I work with
 
@@ -73,4 +79,4 @@ I study Computer Engineering at the Modern Academy of Engineering & Technology a
 
 ---
 
-<sub>The painting at the top is Van Gogh's <a href="https://commons.wikimedia.org/wiki/File:Starry_Night_Over_the_Rhone.jpg"><em>Starry Night Over the Rhône</em></a> (1888), and the lamps are drawn after it. The one inside PixelLab is his <em>The Starry Night</em> (1889).</sub>
+<sub>Inside PixelLab: Van Gogh's <em>The Starry Night</em> (1889), before and after CLAHE histogram equalization.</sub>
