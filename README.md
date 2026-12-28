@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Mohamed Alaa Refaee, Computer Engineering, AI and machine learning, with the gold MR logo" width="100%" />
+  <img src="assets/banner.svg" alt="Mohamed Alaa Refaee, AI and Machine Learning Engineer, with the gold MR logo on a navy wall" width="100%" />
 </p>
 
 <p align="center">
@@ -17,7 +17,13 @@ I study Computer Engineering at the Modern Academy of Engineering & Technology a
 
 **My part:** the first account system with a real database: sign-up, email verification, login and password reset. The code is in a private team repository.<br>`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `CatBoost`
 
-## Latest: PixelLab
+## Try my models in your browser
+
+<a href="https://mohamedrefaee.vercel.app/#work"><img src="assets/word.svg" alt="The word HOME is written by hand, stroke by stroke, and the network answers HOME, 99% sure of every letter." width="100%"></a>
+
+Five models I trained run on **[my portfolio](https://mohamedrefaee.vercel.app/#work)**, right in the page. Write a word by hand, record your voice, test a message for spam, score a loan or estimate a salary. What you write, say or type stays on your device.<br>`TensorFlow` `scikit-learn` `XGBoost` `JavaScript` `WebGL`
+
+## PixelLab
 
 <a href="https://github.com/MohameedAlaa/ImageProcessingToolbox"><img src="assets/pixellab.svg" alt="PixelLab with a slider moving across Van Gogh's The Starry Night: the original on the left, brighter and sharper after histogram equalization on the right."></a>
 
@@ -36,7 +42,7 @@ I study Computer Engineering at the Modern Academy of Engineering & Technology a
 </tr>
 <tr>
 <td width="60" align="center"><img src="assets/handwriting.svg" width="44" alt=""></td>
-<td><b><a href="https://github.com/MohameedAlaa/Handwritten_Character_Recognition">Handwriting Recognition</a></b> · <a href="https://handwritten-recognition.streamlit.app/">Open the app</a><br>Reads a character or a word that you draw or upload.<br><code>TensorFlow</code> <code>Keras</code> <code>OpenCV</code> <code>Streamlit</code></td>
+<td><b><a href="https://github.com/MohameedAlaa/Handwritten_Character_Recognition">Handwriting Recognition</a></b> · <a href="https://handwritten-recognition.streamlit.app/">Open the app</a><br>Reads a letter or a whole word that you draw or upload. 89.4% on the 18,800 EMNIST test letters and digits.<br><code>TensorFlow</code> <code>Keras</code> <code>OpenCV</code> <code>Streamlit</code></td>
 </tr>
 <tr>
 <td width="60" align="center"><img src="assets/calorix.svg" width="44" alt=""></td>
@@ -44,13 +50,9 @@ I study Computer Engineering at the Modern Academy of Engineering & Technology a
 </tr>
 </table>
 
-**Smaller ones:** [credit risk scoring](https://github.com/MohameedAlaa/Credit_Scoring_Model) (ROC-AUC 0.865 on 30,000 borrowers), [emotion in speech](https://github.com/MohameedAlaa/Emotion_Recognition) (tested only on voices the model had never heard) and [salary prediction](https://github.com/MohameedAlaa/Salary-Prediction).
+**Smaller ones:** [emotion in speech](https://github.com/MohameedAlaa/Emotion_Recognition) (66% on actors it never heard, choosing among 8 emotions), [salary prediction](https://github.com/MohameedAlaa/Salary-Prediction) (test R² 0.922), [spam detection](https://github.com/MohameedAlaa/Email_Spam_Detection), [credit risk scoring](https://github.com/MohameedAlaa/Credit_Scoring_Model) (ROC-AUC 0.865 on 30,000 borrowers) and [MARS](https://github.com/MohameedAlaa/MARS-CLOTHING-BRAND), a clothing storefront in plain JavaScript.
 
-<sub>The handwriting app may need a minute to wake up.</sub>
-
-<p align="center">
-  <img src="assets/telemetry.svg" alt="Commits per project: DataLens 42, PixelLab 34, CaloriX 33, FaceSense 26, Handwriting 13." width="100%" />
-</p>
+<sub>The Streamlit apps may need a minute to wake up.</sub>
 
 ## What I work with
 
