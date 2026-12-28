@@ -9,6 +9,14 @@
 
 I study Computer Engineering at the Modern Academy of Engineering & Technology and trained as a machine learning intern with the Digital Egypt Pioneers Initiative (DEPI). I like taking a model past the notebook and turning it into an app that people can open and use.
 
+## Graduation project: ThreatInsight
+
+<a href="https://ai-pentest-ten.vercel.app"><img src="assets/threatinsight.svg" alt="ThreatInsight works in three steps: map a website's pages, forms and APIs, detect possible weaknesses with rules and a trained model, then verify them with safe test requests." width="100%"></a>
+
+**[ThreatInsight](https://ai-pentest-ten.vercel.app)** is a web security scanner I'm building with my team. It maps a site you have permission to test, looks for 13 kinds of weakness such as SQL injection and XSS, and tries to confirm what it finds with safe test requests. For SQL injection, a model trained by the team helps decide what gets checked.
+
+**My part:** the first account system with a real database: sign-up, email verification, login and password reset. The code is in a private team repository.<br>`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `CatBoost`
+
 ## Latest: PixelLab
 
 <a href="https://github.com/MohameedAlaa/ImageProcessingToolbox"><img src="assets/pixellab.svg" alt="PixelLab with a slider moving across Van Gogh's The Starry Night: the original on the left, brighter and sharper after histogram equalization on the right."></a>
@@ -37,8 +45,6 @@ I study Computer Engineering at the Modern Academy of Engineering & Technology a
 </table>
 
 **Smaller ones:** [credit risk scoring](https://github.com/MohameedAlaa/Credit_Scoring_Model) (ROC-AUC 0.865 on 30,000 borrowers), [emotion in speech](https://github.com/MohameedAlaa/Emotion_Recognition) (tested only on voices the model had never heard) and [salary prediction](https://github.com/MohameedAlaa/Salary-Prediction).
-
-**With my team:** our graduation project, a web security scanner. I built its first sign-up, login and password reset, with FastAPI and PostgreSQL.
 
 <sub>The handwriting app may need a minute to wake up.</sub>
 
