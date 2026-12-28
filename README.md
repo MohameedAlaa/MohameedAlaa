@@ -11,7 +11,7 @@ I study Computer Engineering at the Modern Academy of Engineering & Technology a
 
 ## Latest: PixelLab
 
-<a href="https://github.com/MohameedAlaa/ImageProcessingToolbox"><img src="assets/pixellab.jpg" alt="Van Gogh's The Starry Night open in PixelLab. The left half is the original, the right half is brighter and sharper after histogram equalization."></a>
+<a href="https://github.com/MohameedAlaa/ImageProcessingToolbox"><img src="assets/pixellab.svg" alt="PixelLab with a slider moving across Van Gogh's The Starry Night: the original on the left, brighter and sharper after histogram equalization on the right."></a>
 
 **[PixelLab](https://github.com/MohameedAlaa/ImageProcessingToolbox)** is a Windows app for learning image processing. It has 42 operations in 9 groups, an image editor, and an offline plate reader for Arabic and English that runs pre-trained models.<br>`Python` `PySide6` `OpenCV` `ONNX Runtime`
 
