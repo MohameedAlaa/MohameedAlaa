@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Mohamed Alaa Refaee — Computer Engineering Student, AI, Computer Vision and Full-Stack Systems" width="100%" />
+  <img src="assets/banner.svg" alt="Mohamed Alaa Refaee, Computer Engineering student, AI and machine learning, with the gold MR logo" width="100%" />
 </p>
 
 <p align="center">
@@ -43,7 +43,7 @@ I study Computer Engineering at the Modern Academy of Engineering & Technology a
 <sub>The handwriting app may need a minute to wake up.</sub>
 
 <p align="center">
-  <img src="assets/telemetry.svg" alt="Commit telemetry across 5 featured public repositories: DataLens 42, PixelLab 34, CaloriX 33, FaceSense 26, Handwriting 13." width="100%" />
+  <img src="assets/telemetry.svg" alt="Commits per project: DataLens 42, PixelLab 34, CaloriX 33, FaceSense 26, Handwriting 13." width="100%" />
 </p>
 
 ## What I work with
