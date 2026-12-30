@@ -34,7 +34,7 @@ Five models I trained run on **[my portfolio](https://mohamedrefaee.vercel.app/#
 <table>
 <tr>
 <td width="60" align="center"><img src="assets/datalens.svg" width="44" alt=""></td>
-<td><b><a href="https://github.com/MohameedAlaa/DataLens-Analytics">DataLens Analytics</a></b> · <a href="https://data-lens-analytics.vercel.app">Open the app</a><br>Upload a spreadsheet and ask it questions. Sums and averages are calculated exactly with pandas. Open questions go to Gemini, which cites the rows it used.<br><code>FastAPI</code> <code>pandas</code> <code>ChromaDB</code> <code>Gemini</code> <code>React</code></td>
+<td><b><a href="https://github.com/MohameedAlaa/DataLens-Analytics">DataLens Analytics</a></b> · <a href="https://dataalens-analytics.vercel.app">Open the app</a><br>Upload a spreadsheet and ask it questions. Sums and averages are calculated exactly with pandas. Open questions go to Gemini, which cites the rows it used.<br><code>FastAPI</code> <code>pandas</code> <code>Gemini</code> <code>Supabase</code> <code>React</code></td>
 </tr>
 <tr>
 <td width="60" align="center"><img src="assets/facesense.svg" width="44" alt=""></td>
@@ -50,9 +50,9 @@ Five models I trained run on **[my portfolio](https://mohamedrefaee.vercel.app/#
 </tr>
 </table>
 
-**Smaller ones:** [emotion in speech](https://github.com/MohameedAlaa/Emotion_Recognition) (66% on actors it never heard, choosing among 8 emotions), [salary prediction](https://github.com/MohameedAlaa/Salary-Prediction) (test R² 0.922), [spam detection](https://github.com/MohameedAlaa/Email_Spam_Detection), [credit risk scoring](https://github.com/MohameedAlaa/Credit_Scoring_Model) (ROC-AUC 0.865 on 30,000 borrowers) and [MARS](https://github.com/MohameedAlaa/MARS-CLOTHING-BRAND), a clothing storefront in plain JavaScript.
+**Smaller ones:** [emotion in speech](https://github.com/MohameedAlaa/Emotion_Recognition) (7 emotions, on top of the first layers of Whisper-tiny: 80.6% and 65.3% on two sets of actors it never heard), [salary prediction](https://github.com/MohameedAlaa/Salary-Prediction) (test R² 0.922), [spam detection](https://github.com/MohameedAlaa/Email_Spam_Detection), [credit risk scoring](https://github.com/MohameedAlaa/Credit_Scoring_Model) (ROC-AUC 0.865 on 30,000 borrowers) and [MARS](https://github.com/MohameedAlaa/MARS-CLOTHING-BRAND), a clothing storefront in plain JavaScript.
 
-<sub>The Streamlit apps may need a minute to wake up.</sub>
+<sub>DataLens and the Streamlit apps may need a minute to wake up.</sub>
 
 ## What I work with
 
