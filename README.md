@@ -38,7 +38,7 @@ I study Computer Engineering at the Modern Academy of Engineering & Technology a
 **[Try all five on my portfolio](https://mohamedrefaee.vercel.app/#work).** What you write, say or type stays on your device.
 
 - **[Handwriting](https://github.com/MohameedAlaa/Handwritten_Character_Recognition)**: letters and whole words, 89.4% on 18,800 test characters
-- **[Emotion in a voice](https://github.com/MohameedAlaa/Emotion_Recognition)**: 80.6% and 65.3% on two sets of actors it never heard
+- **[Emotion in a voice](https://github.com/MohameedAlaa/Emotion_Recognition)**: on voices it never heard, 77.8% and 65.7% on two English sets and 55.4% in Arabic
 - **[Salary](https://github.com/MohameedAlaa/Salary-Prediction)**: R² 0.922 · **[Loan risk](https://github.com/MohameedAlaa/Credit_Scoring_Model)**: ROC-AUC 0.865 · **[Spam](https://github.com/MohameedAlaa/Email_Spam_Detection)**: 98.65%
 
 ## PixelLab
